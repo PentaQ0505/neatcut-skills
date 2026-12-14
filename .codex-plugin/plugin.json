@@ -1,0 +1,15 @@
+{
+  "name": "neatcut-skills",
+  "version": "1.0.0",
+  "description": "Official Neatcut Agent Skills (v1.0.0) for Codex, ChatGPT, and multi-agent coding environments.",
+  "license": "MIT",
+  "skillProtocolVersion": "1.0.0",
+  "skills": [
+    "./skills/neatcut-core",
+    "./skills/neatcut-pr-to-demo",
+    "./skills/neatcut-talking-head",
+    "./skills/neatcut-privacy-audit",
+    "./skills/neatcut-social-cutdowns",
+    "./skills/neatcut-remake"
+  ]
+}

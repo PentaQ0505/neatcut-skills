@@ -1,0 +1,17 @@
+{
+  "name": "neatcut-skills",
+  "version": "1.0.0",
+  "description": "Controlled full-lifecycle screen demo recording, voice-paced narration, privacy audit, and deterministic video editing skills for Neatcut on macOS.",
+  "author": {
+    "name": "Neatcut"
+  },
+  "license": "MIT",
+  "skills": [
+    "./skills/neatcut-core",
+    "./skills/neatcut-pr-to-demo",
+    "./skills/neatcut-talking-head",
+    "./skills/neatcut-privacy-audit",
+    "./skills/neatcut-social-cutdowns",
+    "./skills/neatcut-remake"
+  ]
+}

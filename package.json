@@ -1,0 +1,39 @@
+{
+  "name": "@neatcut/skills",
+  "version": "1.0.0",
+  "description": "Official MIT Agent Skills for Neatcut macOS screen recording, invisible teleprompter, voice-paced narration, privacy redaction, and deterministic timeline editing.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PentaQ0505/neatcut-skills.git"
+  },
+  "homepage": "https://github.com/PentaQ0505/neatcut-skills#readme",
+  "bugs": {
+    "url": "https://github.com/PentaQ0505/neatcut-skills/issues"
+  },
+  "keywords": [
+    "agent-skills",
+    "mcp",
+    "neatcut",
+    "video-editing",
+    "screen-recording",
+    "claude-code",
+    "codex",
+    "cursor",
+    "kimi-code",
+    "antigravity",
+    "windsurf"
+  ],
+  "files": [
+    "LICENSE",
+    "README.md",
+    "skills",
+    "templates",
+    ".claude-plugin",
+    ".codex-plugin"
+  ],
+  "neatcut": {
+    "skillProtocolVersion": "1.0.0",
+    "minDesktopAppVersion": "1.0.0"
+  }
+}
